@@ -1,0 +1,11 @@
+# Jekyll build
+_site/
+.sass-cache/
+.jekyll-cache/
+.jekyll-metadata
+vendor/
+
+# Temp
+*.tmp
+*.swp
+*~

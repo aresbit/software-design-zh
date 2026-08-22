@@ -1,0 +1,8 @@
+markdown: kramdown
+kramdown:
+  input: GFM
+  math_engine: mathjax
+
+title: 软件设计 (中译版)
+description: "Stanford CS190 — Software Design Studio, Winter 2024 (John Ousterhout), 基于课程讲义与《A Philosophy of Software Design》，含详细设计逻辑推导扩写"
+theme: jekyll-theme-cayman
